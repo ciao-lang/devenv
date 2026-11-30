@@ -9,6 +9,7 @@ depends([
   ciaopp-[version>='1.7.0'],
   ciao_emacs-[version>='1.26'], % (same as 'core')
   ciaofmt-[version>='1.0.0'],
+  exfilter-[version>='1.0'], % (for the ciaopp tutorials manual)
   % TODO: add more bundles?
   % Include general manuals
   alldocs-[version>='1.26'] % (same as 'core')
