@@ -1,6 +1,6 @@
 :- bundle(devenv).
 % The default development environment
-version('1.26.0'). % (same as 'core')
+version('1.26.1'). % (same as 'core')
 alias_paths([]).
 depends([
   builder-[version>='1.26'], % (same as 'core')
